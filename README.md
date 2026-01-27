@@ -1,4 +1,4 @@
-# Free Static HTML Website Templates
+# FREE STATIC HTML WEBSITE TEMPLATE
 Free Static HTML Email templates created using the [Slides Website Builder](https://designmodo.com/slides/).
 
 Here are a few [website templates](https://designmodo.com/website-templates/) you can use for free.
